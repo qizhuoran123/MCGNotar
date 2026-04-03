@@ -1,0 +1,16 @@
+{
+  "itemGroup.mcgnotar": "Example Mod Tab",
+  "block.mcgnotar.example_block": "Example Block",
+  "item.mcgnotar.example_item": "Example Item",
+
+  "mcgnotar.configuration.title": "MCG_Notar Configs",
+  "mcgnotar.configuration.section.mcgnotar.common.toml": "MCG_Notar Configs",
+  "mcgnotar.configuration.section.mcgnotar.common.toml.title": "MCG_Notar Configs",
+  "mcgnotar.configuration.items": "Item List",
+  "mcgnotar.configuration.logDirtBlock": "Log Dirt Block",
+  "mcgnotar.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mcgnotar.configuration.magicNumber": "Magic Number",
+  "gui.mcgnotar.notary_button_notarize": "Notarize",
+  "gui.mcgnotar.notary_button_denotarize": "Denotarize",
+  "gui.mcgnotar.notary_table": "Notary Table"
+}

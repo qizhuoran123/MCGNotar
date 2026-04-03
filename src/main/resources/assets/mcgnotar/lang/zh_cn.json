@@ -1,0 +1,7 @@
+{
+  "gui.mcgnotar.notary_button_notarize": "公证",
+  "gui.mcgnotar.notary_button_denotarize": "清除",
+  "gui.mcgnotar.notary_table": "公证台",
+  "block.mcgnotar.notary_table": "公证台",
+  "item.mcgnotar.notary_table": "公证台"
+}

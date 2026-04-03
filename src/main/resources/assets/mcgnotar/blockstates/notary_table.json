@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mcgnotar:block/notary_table"
+    }
+  }
+}
